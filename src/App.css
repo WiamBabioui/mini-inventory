@@ -1,0 +1,111 @@
+/* ========== GLOBAL ========== */
+body {
+  font-family: Arial, sans-serif;
+  background: #f5f7fb;
+  padding: 20px;
+  color: #222;
+}
+
+/* En-tête */
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 30px;
+}
+
+header a {
+  text-decoration: none;
+  font-size: 20px;
+  font-weight: bold;
+  color: #444;
+}
+
+/* ========== BUTTONS ========== */
+button, .btn {
+  background: #4e73df;
+  color: white;
+  border: none;
+  padding: 10px 18px;
+  border-radius: 10px;
+  cursor: pointer;
+  font-size: 14px;
+  transition: 0.2s;
+}
+
+button:hover, .btn:hover {
+  background: #4c40e9;
+}
+
+.btn-danger {
+  background: #e74a3b;
+}
+
+.btn-danger:hover {
+  background: #c0392b;
+}
+
+/* ========== LINKS ========== */
+a {
+  color: #4e73df;
+  text-decoration: none;
+  font-weight: 500;
+}
+
+a:hover {
+  text-decoration: underline;
+}
+
+/* ========== TABLE ========== */
+table {
+  border-collapse: collapse;
+  background: white;
+  border-radius: 10px;
+  overflow: hidden;
+  box-shadow: 0 3px 8px rgba(0,0,0,0.1);
+  min-width: 600px;
+}
+
+th, td {
+  padding: 12px 15px;
+  border-bottom: 1px solid #eee;
+}
+
+th {
+  background: #4e73df;
+  font-weight: bold;
+}
+
+tr:hover {
+  background: #f9f9ff;
+}
+
+/* Badge rouge (low stock) */
+.badge-red {
+  background: #e74c3c;
+  padding: 3px 7px;
+  border-radius: 5px;
+  color: white;
+  font-size: 12px;
+}
+.form {
+  width: 400px;
+}
+
+.form-row {
+  display: flex;
+  align-items: center;
+  margin-bottom: 12px;
+}
+
+.form-row label {
+  width: 120px;        /* largeur fixe pour alignement */
+  font-weight: 500;
+}
+
+.form-row input {
+  flex: 1;             /* prend le reste de la ligne */
+  border-radius: 4px;
+  padding: 6px 8px;
+  border: 1px solid #ccc;
+}
